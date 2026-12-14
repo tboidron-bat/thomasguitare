@@ -1,4 +1,4 @@
-fetch("/lesson/classique/__sidebar/sidebar.html")
+fetch("/lesson/classique/debutant_avance/__sidebar/sidebar.html")
 .then(response => response.text())
 .then(html =>
 {
